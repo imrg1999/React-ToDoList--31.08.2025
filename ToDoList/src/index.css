@@ -1,0 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Dancing+Script:wght@400..700&family=Story+Script&display=swap');
+
+@import "tailwindcss";
+
+
+*{
+  font-family: "Dancing Script", cursive;;
+}
